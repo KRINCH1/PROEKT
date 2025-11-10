@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XUITA Список дел</string>
+    <string name="my_tasks">Мои задачи</string>
+    <string name="no_tasks">Задач пока нет</string>
+    <string name="add_first_task">Нажми + чтобы добавить первую задачу</string>
+    <string name="total_tasks">Всего: %d задач (%d выполнено)</string>
+    <string name="statistics">Статистика</string>
+    <string name="total_tasks_stat">Всего задач</string>
+    <string name="completed">Выполнено</string>
+    <string name="in_progress">В процессе</string>
+    <string name="completion_rate">Процент выполнения</string>
+    <string name="keep_up_good_work">Так держать!</string>
+    <string name="add_new_task">Добавить новую задачу</string>
+    <string name="task_title">Название задачи</string>
+    <string name="description_optional">Описание (необязательно)</string>
+    <string name="cancel">Отмена</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="tasks">Задачи</string>
+    <string name="stats">Статистика</string>
+    <string name="delete">Удалить</string>
+    <string name="completed_task">Выполнено</string>
+    <string name="incomplete_task">Не выполнено</string>
+    <string name="add_task_desc">Добавить задачу</string>
+    <string name="settings">Настройки</string>
+    <string name="change_theme">Сменить тему</string>
+    <string name="light_theme">Светлая тема</string>
+    <string name="dark_theme">Тёмная тема</string>
+    <string name="auto_theme">Авто тема</string>
+    <string name="theme_settings">Настройки темы</string>
+</resources>
